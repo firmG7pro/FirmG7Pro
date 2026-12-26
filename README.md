@@ -1,4 +1,4 @@
-# FirmG7Pro
+# firmG7Pro
 
 Utilidad de escritorio para Windows para el mando GameSir G7 Pro. Gestiona las ediciones oficiales de firmware de GameSir, la compatibilidad inalámbrica con Xbox, el modo dongle de Xbox 360 y el reemparejamiento 2.4G (`G7Pair`).
 
