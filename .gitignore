@@ -1,0 +1,4 @@
+# Los ZIP/EXE de la app se publican como Release, no dentro del repositorio
+*.zip
+*.exe
+*.msi
