@@ -1,10 +1,15 @@
 # FirmG7Pro
 
-Utilidad de escritorio para Windows para el mando GameSir G7 Pro. Gestiona las ediciones oficiales de firmware de GameSir, la compatibilidad inalámbrica con Xbox, el modo dongle de Xbox 360, Controller Studio y el reemparejamiento 2.4G (`G7Pair`).
-
-> Ajusta esta descripción a las funciones reales de tu app antes de publicar.
+Utilidad de escritorio para Windows para el mando GameSir G7 Pro. Gestiona las ediciones oficiales de firmware de GameSir, la compatibilidad inalámbrica con Xbox, el modo dongle de Xbox 360 y el reemparejamiento 2.4G (`G7Pair`).
 
 Este repositorio aloja las versiones compiladas oficiales de FirmG7Pro y sus sumas de comprobación (checksums). El código fuente se mantiene en privado.
+
+## Funciones
+
+- Gestión de las ediciones oficiales de firmware de GameSir.
+- Compatibilidad inalámbrica con Xbox.
+- Modo dongle de Xbox 360.
+- Reemparejamiento 2.4G (`G7Pair`).
 
 ## Enlaces oficiales
 
@@ -17,7 +22,7 @@ Este repositorio aloja las versiones compiladas oficiales de FirmG7Pro y sus sum
 
 | Archivo | Tamaño | SHA-256 |
 | --- | ---: | --- |
-| `FirmG7Pro_1.0.0.zip` | 42.749.921 bytes | `43F901B43CC944282CFE099707FB4D13EF72D76AE015D52623EAC8A62AB68985` |
+| `FirmG7Pro_1.3.0.zip` | 42.749.921 bytes | `43F901B43CC944282CFE099707FB4D13EF72D76AE015D52623EAC8A62AB68985` |
 
 ## Instalación
 
